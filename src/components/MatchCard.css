@@ -1,0 +1,154 @@
+.match-card-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.match-card {
+  padding: var(--space-lg);
+  transition: all 0.4s var(--ease-out);
+  will-change: transform;
+  cursor: pointer;
+}
+
+.match-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-md);
+}
+
+.match-card__stage {
+  font-size: 0.7rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.match-card__teams {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-md);
+  gap: var(--space-md);
+}
+
+.match-card__team {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-xs);
+  text-align: center;
+}
+
+.match-card__flag {
+  font-size: 2.5rem;
+  line-height: 1;
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.3));
+}
+
+.match-card__team-name {
+  font-family: var(--font-heading);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.match-card__prob {
+  font-size: 0.7rem;
+  color: var(--gold);
+  opacity: 0.8;
+}
+
+.match-card__vs {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 48px;
+}
+
+.match-card__vs-text {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  color: var(--text-secondary);
+  letter-spacing: 3px;
+}
+
+.match-card__score {
+  font-size: 1.5rem;
+  color: var(--white);
+}
+
+.match-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: var(--space-sm);
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.match-card__time {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.match-card__date {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.match-card__ist {
+  font-family: var(--font-number);
+  font-size: 0.8rem;
+  color: var(--electric);
+  font-weight: 600;
+}
+
+.match-card__venue {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+/* Prediction bar */
+.match-card__prediction {
+  display: flex;
+  height: 3px;
+  border-radius: 2px;
+  overflow: hidden;
+  margin-top: var(--space-md);
+  gap: 1px;
+}
+
+.match-card__prediction-bar {
+  height: 100%;
+  transition: width 0.6s var(--ease-out);
+}
+
+.match-card__prediction-bar--home {
+  background: var(--electric);
+}
+
+.match-card__prediction-bar--draw {
+  background: var(--gray-600);
+}
+
+.match-card__prediction-bar--away {
+  background: var(--gold);
+}
+
+/* Compact variant */
+.match-card--compact {
+  padding: var(--space-md);
+}
+
+.match-card--compact .match-card__flag {
+  font-size: 1.8rem;
+}
+
+.match-card--compact .match-card__team-name {
+  font-size: 0.65rem;
+}

@@ -1,0 +1,136 @@
+.favorites-page {
+  padding-top: 100px;
+  padding-bottom: 120px;
+  min-height: 100vh;
+}
+
+.favorites-section {
+  margin-bottom: var(--space-2xl);
+}
+
+.favorites-selector {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+.fav-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: 8px 14px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border-color);
+  background: var(--bg-glass);
+  color: var(--text-primary);
+  cursor: pointer;
+  font-size: 0.8rem;
+  transition: all var(--transition-fast);
+  font-family: var(--font-body);
+}
+
+.fav-chip:hover {
+  border-color: var(--gold);
+  background: rgba(212, 175, 55, 0.05);
+}
+
+.fav-chip--active {
+  border-color: var(--gold);
+  background: rgba(212, 175, 55, 0.15);
+  color: var(--gold);
+}
+
+.fav-chip__flag {
+  font-size: 1.2rem;
+}
+
+.fav-chip__check {
+  font-size: 0.7rem;
+  opacity: 0.6;
+}
+
+/* Favorite team block */
+.fav-team-block {
+  padding: var(--space-lg);
+  margin-bottom: var(--space-md);
+}
+
+.fav-team-block__header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  margin-bottom: var(--space-md);
+  padding-bottom: var(--space-md);
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.fav-team-block__flag {
+  font-size: 2rem;
+}
+
+.fav-team-block__name {
+  font-family: var(--font-heading);
+  font-size: 0.9rem;
+  color: var(--white);
+  letter-spacing: 1px;
+  flex: 1;
+}
+
+.fav-team-block__matches {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.fav-match {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  padding: var(--space-sm) 0;
+  border-bottom: 1px solid rgba(255,255,255,0.03);
+  flex-wrap: wrap;
+}
+
+.fav-match:last-child { border-bottom: none; }
+
+.fav-match__teams {
+  font-size: 0.85rem;
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.fav-match__time {
+  font-family: var(--font-number);
+  font-size: 0.75rem;
+  color: var(--electric);
+}
+
+.fav-match__venue {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+/* Empty state */
+.favorites-empty {
+  text-align: center;
+  padding: var(--space-3xl);
+  color: var(--text-secondary);
+}
+
+.favorites-empty__icon {
+  font-size: 3rem;
+  margin-bottom: var(--space-md);
+}
+
+@media (max-width: 768px) {
+  .favorites-page {
+    padding-top: 80px;
+  }
+
+  .fav-match {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-xs);
+  }
+}

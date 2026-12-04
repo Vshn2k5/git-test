@@ -1,0 +1,113 @@
+.groups-page {
+  padding-top: 100px;
+  padding-bottom: 120px;
+  min-height: 100vh;
+}
+
+.groups-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+  gap: var(--space-lg);
+}
+
+.group-table {
+  overflow: hidden;
+}
+
+.group-table__header {
+  padding: var(--space-md) var(--space-lg);
+  background: rgba(212, 175, 55, 0.08);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.group-table__title {
+  font-family: var(--font-heading);
+  font-size: 0.9rem;
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.group-table__table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.group-table__th {
+  padding: var(--space-sm) var(--space-sm);
+  font-size: 0.65rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+  text-align: center;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.group-table__th--team {
+  text-align: left;
+  padding-left: var(--space-lg);
+}
+
+.group-table__th--pts {
+  color: var(--gold);
+}
+
+.group-table__row {
+  transition: background var(--transition-fast);
+}
+
+.group-table__row:hover {
+  background: rgba(255,255,255,0.03);
+}
+
+.group-table__row--qualify {
+  border-left: 3px solid var(--success);
+}
+
+.group-table__td {
+  padding: var(--space-md) var(--space-sm);
+  font-size: 0.8rem;
+  color: var(--text-primary);
+  text-align: center;
+}
+
+.group-table__td--team {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  text-align: left;
+  padding-left: var(--space-lg);
+}
+
+.group-table__pos {
+  font-family: var(--font-number);
+  font-size: 0.7rem;
+  color: var(--text-secondary);
+  width: 16px;
+}
+
+.group-table__flag {
+  font-size: 1.4rem;
+}
+
+.group-table__name {
+  font-weight: 600;
+  font-size: 0.8rem;
+}
+
+.group-table__td--pts {
+  font-weight: 700;
+  color: var(--white);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .groups-page {
+    padding-top: 80px;
+  }
+
+  .groups-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,18 @@
+/* src/design/fonts.css */
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600;700&family=Space+Grotesk:wght@400;600&family=Orbitron:wght@400;700&display=swap');
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+h1, .display {
+  font-family: 'Bebas Neue', cursive;
+}
+
+h2, .ui-heading {
+  font-family: 'Orbitron', sans-serif;
+}
+
+.number {
+  font-family: 'Space Grotesk', sans-serif;
+}

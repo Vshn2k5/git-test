@@ -1,0 +1,97 @@
+.stadiums-page {
+  padding-top: 100px;
+  padding-bottom: 120px;
+  min-height: 100vh;
+}
+
+.stadiums-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: var(--space-lg);
+}
+
+.stadium-card {
+  overflow: hidden;
+}
+
+.stadium-card__visual {
+  position: relative;
+  height: 120px;
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.08), rgba(0, 191, 255, 0.08));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stadium-card__icon {
+  font-size: 3.5rem;
+  opacity: 0.8;
+}
+
+.stadium-card__country-flag {
+  position: absolute;
+  top: var(--space-md);
+  right: var(--space-md);
+  font-size: 1.4rem;
+}
+
+.stadium-card__info {
+  padding: var(--space-lg);
+}
+
+.stadium-card__name {
+  font-family: var(--font-heading);
+  font-size: 0.85rem;
+  color: var(--white);
+  letter-spacing: 1px;
+  margin-bottom: var(--space-xs);
+}
+
+.stadium-card__city {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  margin-bottom: var(--space-md);
+}
+
+.stadium-card__capacity {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-sm);
+}
+
+.stadium-card__capacity-label {
+  font-size: 0.7rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.stadium-card__capacity-value {
+  font-size: 0.9rem;
+  color: var(--gold);
+}
+
+.stadium-card__capacity-bar {
+  height: 4px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.stadium-card__capacity-fill {
+  height: 100%;
+  background: var(--gradient-gold);
+  border-radius: 2px;
+  transition: width 0.8s var(--ease-out);
+}
+
+@media (max-width: 768px) {
+  .stadiums-page {
+    padding-top: 80px;
+  }
+
+  .stadiums-grid {
+    grid-template-columns: 1fr;
+  }
+}
